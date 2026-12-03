@@ -11,16 +11,16 @@
         "symfony/ai-bundle": "^1.0@beta",
         "symfony/ai-generic-platform": "^1.0@beta",
         "symfony/ai-platform": "^1.0@beta",
-        "symfony/clock": "8.1.*",
+        "symfony/clock": "8.2.*",
         "symfony/console": "8.1.*",
         "symfony/dotenv": "8.1.*",
         "symfony/flex": "^2",
         "symfony/framework-bundle": "8.1.*",
         "symfony/lock": "8.1.*",
         "symfony/mcp-bundle": "^1.0@beta",
-        "symfony/process": "8.1.*",
+        "symfony/process": "8.2.*",
         "symfony/rate-limiter": "8.1.*",
-        "symfony/runtime": "8.1.*",
+        "symfony/runtime": "8.2.*",
         "symfony/yaml": "8.1.*"
     },
     "require-dev": {
@@ -31,8 +31,8 @@
         "phpstan/phpstan-symfony": "^2.1",
         "phpunit/phpunit": "^13.4",
         "rector/rector": "^2.8",
-        "symfony/browser-kit": "8.1.*",
-        "symfony/css-selector": "8.1.*"
+        "symfony/browser-kit": "8.2.*",
+        "symfony/css-selector": "8.2.*"
     },
     "config": {
         "allow-plugins": {
